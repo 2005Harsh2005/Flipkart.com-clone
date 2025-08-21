@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    font-family: arial , sans-serif;
+    border: border-box;
+
+}
+body{ background: #f1f3f6;}
+
+.navbar{
+ align-items: center;
+   display: flex;
+   justify-content: space-between;
+    background:#2874f0;
+    color: #fff;
+
+}
+.logo-name{
+    color:white ;
+}
+
+.logo p{
+    font-size: 0.85rem;
+    color: #222f3d;
+}
+ .logo a{
+    color:orange;
+    font-size: 0.85rem;
+ }
+.logo-con{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.logo{
+   font-size: 1.5rem;
+   font-family: Arial, Helvetica, sans-serif;
+     font-weight: 700;
+  color: #fff;
+}
+
+
+.nav-search{
+
+    flex:1;
+    display: flex;
+    margin: 0.1rem;
+  
+}
+.search-input{
+    flex: 1;
+    padding: 0.6rem;
+    border: none;
+    border-radius: 2px 0 0 2px;
+    outline: none;
+}
+.search-btn{
+    background: #ffe11b;
+    border: none;
+    padding: 0.1rem;
+    cursor: pointer;
+    border-radius: 0 2px 2px 0;
+}
+.nav-menu{
+    display: flex;
+    gap: 1rem;
+
+}
+
+.nav-menu a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.nav-menu a:hover{
+    text-decoration: underline;
+}
+
+
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    gap: 1rem;
+    padding: 1rem;
+    background:#fff;
+    flex-wrap: wrap;
+
+}
+.box{
+    height: 220px;
+    width: 180px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2 ease;
+    cursor: pointer;
+}
+.box-img{
+    height: 100px;
+    width: 100px;
+    margin: auto;
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.box-content{
+    margin-top: 0.5rem;
+   font-weight: 600;
+   color: #333;
+}
+.box-content{
+    text-align: center;
+
+}
+.box:hover{
+    transform: translate(-5px);
+    box-shadow: 0 4px rgba( 0, 0 , 0 , 0 , 2);
+}
+.box-content p{
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: #333;
+}
+.more-shopping {
+margin-top: 30px;
+margin-left: 20px;
+padding: 15px;
+background-color: #fff;
+ /* border-radius: 6px;  */
+ 
+
+}
+.margin-shopping h2{
+    margin-bottom: 15px;
+    color: #333;
+
+}
+.more-shopping .box{
+    margin-top: 20px;
+    width: 160px;
+    height: 200px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.more-shopping .boxes{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.more-shopping .box:hover{
+    transform: translate(-5px);
+    box-shadow: 0 4px rgba(0, 0, 0, 0 , 2);
+
+}
+.more-shopping.box-img{
+    width: 100px;
+    height: 100px;
+    margin: 10px auto;
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+}
+.box-content{
+    justify-content: space-evenly;
+
+}
+.box-content h2{
+    font-size: 0.85rem;
+    color: #008c00;
+}
+
+.footer{
+    margin-top: 15px;
+
+}
+
+.footer{
+    background-color: #172337;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    margin-top: 40px;
+
+}
+.footer-top{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 20px;
+    border-bottom: 1px solid #454d5e;
+}
+.footer-column h4{
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    color: #878787;
+}
+.footer-column a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.85rem;
+    margin: 5px 0 ;
+    transition: 0.3s;
+}
+.footer-column a:hover{
+    text-decoration: underline;
+
+}
+
+/** address section**/
+.footer-address{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 20px;
+    border-bottom: 1px solid #454d5e;
+}
+.address-box{
+    width: 45%;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+.address-box h4{
+    color: #878787;
+    margin-bottom: 10px;
+}
+
+/** Bottom bar**/
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 0.85rem;
+    color: white;
+    background-color: #0d1931;
+    
+}
+.foot-top a {
+color: black;
+}
